@@ -1,0 +1,60 @@
+Executing action: all (aliases: build)
+Running ninja in directory ./firmware-recovery/firmware/build
+Executing "ninja all"...
+[1/10] Performing build step for 'bootloader'
+[1/1] cd ./firmware-recovery/firmware/build/bootloader/esp-idf/esptool_py && ~/.espressif/python_env/idf5.5_py3.9_env/bin/python $HOME/esp-idf-v5.5.6/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x0 ./firmware-recovery/firmware/build/bootloader/bootloader.bin
+Bootloader binary size 0x5120 bytes. 0x2ee0 bytes (37%) free.
+[2/10] No install step for 'bootloader'
+[3/10] Completed 'bootloader'
+[4/10] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/app.c.obj
+[5/10] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/update.c.obj
+[6/10] Linking C static library esp-idf/main/libmain.a
+[7/10] Generating esp-idf/esp_system/ld/sections.ld
+[8/10] Linking CXX executable weather_recovery.elf
+[9/10] Generating binary image from built executable
+esptool.py v4.12.0
+Creating esp32c3 image...
+Merged 2 ELF sections
+Successfully created esp32c3 image.
+Generated ./firmware-recovery/firmware/build/weather_recovery.bin
+[10/10] cd ./firmware-recovery/firmware/build/esp-idf/esptool_py && ~/.espressif/python_env/idf5.5_py3.9_env/bin/python $HOME/esp-idf-v5.5.6/components/partition_table/check_sizes.py --offset 0x8000 partition --type app ./firmware-recovery/firmware/build/partition_table/partition-table.bin ./firmware-recovery/firmware/build/weather_recovery.bin
+weather_recovery.bin binary size 0xec5b0 bytes. Smallest app partition is 0x1e0000 bytes. 0xf3a50 bytes (51%) free.
+
+Project build complete. To flash, run:
+ idf.py flash
+or
+ idf.py -p PORT flash
+or
+ python -m esptool --chip esp32c3 -b 460800 --before default_reset --after hard_reset write_flash --flash_mode dio --flash_size 4MB --flash_freq 80m 0x0 firmware/build/bootloader/bootloader.bin 0x8000 firmware/build/partition_table/partition-table.bin 0xf000 firmware/build/ota_data_initial.bin 0x20000 firmware/build/weather_recovery.bin
+or from the "./firmware-recovery/firmware/build" directory
+ python -m esptool --chip esp32c3 -b 460800 --before default_reset --after hard_reset write_flash "@flash_args"
+Executing action: all (aliases: build)
+Running ninja in directory ./firmware-recovery/build-lab
+Executing "ninja all"...
+[1/10] Performing build step for 'bootloader'
+[1/1] cd ./firmware-recovery/build-lab/bootloader/esp-idf/esptool_py && ~/.espressif/python_env/idf5.5_py3.9_env/bin/python $HOME/esp-idf-v5.5.6/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x0 ./firmware-recovery/build-lab/bootloader/bootloader.bin
+Bootloader binary size 0x5150 bytes. 0x2eb0 bytes (36%) free.
+[2/10] No install step for 'bootloader'
+[3/10] Completed 'bootloader'
+[4/10] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/app.c.obj
+[5/10] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/update.c.obj
+[6/10] Linking C static library esp-idf/main/libmain.a
+[7/10] Generating esp-idf/esp_system/ld/sections.ld
+[8/10] Linking CXX executable weather_recovery.elf
+[9/10] Generating binary image from built executable
+esptool.py v4.12.0
+Creating esp32c3 image...
+Merged 2 ELF sections
+Successfully created esp32c3 image.
+Generated ./firmware-recovery/build-lab/weather_recovery.bin
+[10/10] cd ./firmware-recovery/build-lab/esp-idf/esptool_py && ~/.espressif/python_env/idf5.5_py3.9_env/bin/python $HOME/esp-idf-v5.5.6/components/partition_table/check_sizes.py --offset 0x8000 partition --type app ./firmware-recovery/build-lab/partition_table/partition-table.bin ./firmware-recovery/build-lab/weather_recovery.bin
+weather_recovery.bin binary size 0xed4c0 bytes. Smallest app partition is 0x1e0000 bytes. 0xf2b40 bytes (51%) free.
+
+Project build complete. To flash, run:
+ idf.py flash
+or
+ idf.py -p PORT flash
+or
+ python -m esptool --chip esp32c3 -b 460800 --before default_reset --after hard_reset write_flash --flash_mode dio --flash_size 4MB --flash_freq 80m 0x0 build-lab/bootloader/bootloader.bin 0x8000 build-lab/partition_table/partition-table.bin 0xf000 build-lab/ota_data_initial.bin 0x20000 build-lab/weather_recovery.bin
+or from the "./firmware-recovery/build-lab" directory
+ python -m esptool --chip esp32c3 -b 460800 --before default_reset --after hard_reset write_flash "@flash_args"

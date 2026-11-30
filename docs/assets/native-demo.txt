@@ -1,0 +1,5 @@
+$ ./build/pmctl --emulate demo
+pstate=3 target=3 limit_w=250 temp_mc=40000 status=0 error=0 mhz=300 mv=650 sequence=0 transitions=0 timeouts=0 lost_irqs=0
+pstate=0 target=0 limit_w=250 temp_mc=40000 status=2 error=0 mhz=1500 mv=950 sequence=1 transitions=1 timeouts=0 lost_irqs=0
+pstate=3 target=0 limit_w=70 temp_mc=40000 status=2 error=0 mhz=300 mv=650 sequence=1 transitions=1 timeouts=0 lost_irqs=0
+pstate=2 target=2 limit_w=70 temp_mc=40000 status=2 error=0 mhz=600 mv=750 sequence=2 transitions=2 timeouts=0 lost_irqs=0

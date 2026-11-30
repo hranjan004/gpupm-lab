@@ -1,0 +1,4 @@
+iverilog -g2012 -s tb_video -o ../build/fpga/tb_video rtl/pm_video.v tests/tb_video.v
+vvp ../build/fpga/tb_video
+PASS video: 420000 pixel periods, sync, blanking, glyph, atomic frame snapshot and reset; 33280 text pixels
+tests/tb_video.v:47: $finish called at 4200056000 (1ps)

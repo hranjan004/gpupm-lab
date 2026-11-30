@@ -1,0 +1,14 @@
+[
+  {
+    "profile": "normal",
+    "valid_original": true,
+    "rejected_mutations": 7,
+    "method": "host esptool parser + explicit digest/checksum checks; not device OTA execution"
+  },
+  {
+    "profile": "lab",
+    "valid_original": true,
+    "rejected_mutations": 7,
+    "method": "host esptool parser + explicit digest/checksum checks; not device OTA execution"
+  }
+]

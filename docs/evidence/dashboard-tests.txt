@@ -1,0 +1,11 @@
+test_state_control_security_and_assets (test_dashboard.APITests) ... ok
+test_concurrent_requests (test_dashboard.NativeTests) ... ok
+test_persistent_state_and_recovery (test_dashboard.NativeTests) ... ok
+test_validation_and_benchmark_job (test_dashboard.NativeTests) ... ok
+test_codec (test_dashboard.SerialTests) ... ok
+test_uart_host_against_pseudoterminal (test_dashboard.SerialTests) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 1.150s
+
+OK

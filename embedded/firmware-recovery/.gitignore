@@ -1,0 +1,13 @@
+firmware/build*/
+firmware/sdkconfig
+firmware/sdkconfig.old
+build/
+.venv/
+__pycache__/
+*.pyc
+*.pem
+*.key
+firmware/sdkconfig.lab
+firmware/sdkconfig.lab.old
+/build-lab/
+/backups/

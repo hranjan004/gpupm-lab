@@ -1,0 +1,32 @@
+-- Configuring done (0.1s)
+-- Generating done (0.0s)
+-- Build files have been written to: ./firmware-recovery/build
+[ 25%] Building C object CMakeFiles/recovery.dir/core/recovery.c.o
+[ 50%] Linking C static library librecovery.a
+[ 50%] Built target recovery
+[ 75%] Building C object CMakeFiles/test_core.dir/tests/test_core.c.o
+[100%] Linking C executable test_core
+[100%] Built target test_core
+Test project ./firmware-recovery/build
+    Start 1: recovery_core
+1/1 Test #1: recovery_core ....................   Passed    0.17 sec
+
+100% tests passed, 0 tests failed out of 1
+
+Total Test time (real) =   0.17 sec
+test_all_interrupted_chunk_boundaries (test_host.RecoveryTests) ... ok
+test_corruption_first_middle_last (test_host.RecoveryTests) ... ok
+test_duplicate_chunk_aborts (test_host.RecoveryTests) ... ok
+test_each_stalled_task_rolls_back (test_host.RecoveryTests) ... ok
+test_missing_ack_is_bounded (test_host.RecoveryTests) ... ok
+test_outages_and_sensor_failure_do_not_block_confirmation (test_host.RecoveryTests) ... ok
+test_power_loss_trial_boot_rolls_back (test_host.RecoveryTests) ... ok
+test_slot_alternation_preserves_last_confirmed (test_host.RecoveryTests) ... ok
+test_unhealthy_device_rejects_update (test_host.RecoveryTests) ... ok
+test_update_confirm (test_host.RecoveryTests) ... ok
+test_valid_hash_invalid_image (test_host.RecoveryTests) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.002s
+
+OK

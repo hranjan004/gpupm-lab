@@ -1,0 +1,12 @@
+{
+  "archive": "~/Downloads/wttr.in-master.zip",
+  "sha256": "e63fa58f197512067daec61d4dd1c20cf84e8ca4261b420a6e604e7c999d1625",
+  "entries": 796,
+  "expanded_bytes": 13178794,
+  "executed": false,
+  "extracted": [
+    "README.md",
+    "LICENSE",
+    "go.mod"
+  ]
+}

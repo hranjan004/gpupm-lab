@@ -1,0 +1,63 @@
+{
+  "backend": {
+    "kind": "fpga",
+    "name": "iCEBreaker USB UART"
+  },
+  "connection": {
+    "connected": true,
+    "error": null
+  },
+  "registers": {
+    "id": 1347223553,
+    "target": 3,
+    "pstate": 3,
+    "limit_w": 250,
+    "temp_mc": 40000,
+    "status": 2,
+    "command": 0,
+    "irq_status": 0,
+    "irq_mask": 3,
+    "error": 0,
+    "mhz": 300,
+    "mv": 650,
+    "sequence": 647,
+    "fault": 0,
+    "transitions": 0,
+    "timeouts": 0,
+    "lost_irqs": null
+  },
+  "host": {
+    "os": "Darwin",
+    "architecture": "arm64",
+    "cores": 10,
+    "memory_gib": 24.0,
+    "model": "Mac16,1",
+    "source": "Read-only OS telemetry; no Mac power controls",
+    "load": [
+      3.12744140625,
+      3.44580078125,
+      3.50537109375
+    ]
+  },
+  "samples": [
+    {
+      "time": 1792961424.2746198,
+      "mhz": 300,
+      "mv": 650,
+      "temp_mc": 40000
+    }
+  ],
+  "events": [],
+  "latency": {
+    "count": 0,
+    "mean_ms": null,
+    "p95_ms": null
+  },
+  "job": {
+    "running": false,
+    "kind": null,
+    "completed": 0,
+    "total": 0,
+    "errors": 0
+  }
+}

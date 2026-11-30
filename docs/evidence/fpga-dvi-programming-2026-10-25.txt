@@ -1,0 +1,25 @@
+init..
+cdone: high
+reset..
+cdone: low
+flash ID: 0xEF 0x40 0x18 0x00
+reading..
+done.
+cdone: high
+Bye.
+Backup: build/fpga/backups/ib0K3xH8-20261025-140136-7523.bin
+Restore command: iceprog -d s:0x0403:0x6010:ib0K3xH8 build/fpga/backups/ib0K3xH8-20261025-140136-7523.bin
+init..
+cdone: high
+reset..
+cdone: low
+flash ID: 0xEF 0x40 0x18 0x00
+file size: 104090
+erase 64kB sector at 0x000000..
+erase 64kB sector at 0x010000..
+programming..
+done.
+reading..
+VERIFY OK
+cdone: high
+Bye.

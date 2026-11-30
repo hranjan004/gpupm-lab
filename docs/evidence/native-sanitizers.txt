@@ -1,0 +1,17 @@
+mkdir -p build
+cc -I/opt/homebrew/opt/libffi/include -I/opt/homebrew/opt/zlib/include -I/opt/homebrew/opt/expat/include -Iinclude -Iuserspace -O1 -g -std=c11 -Wall -Wextra -Werror -Wpedantic -fsanitize=address,undefined -fno-omit-frame-pointer -L/opt/homebrew/opt/libffi/lib -L/opt/homebrew/opt/zlib/lib -L/opt/homebrew/opt/expat/lib userspace/pmctl.c core/pm_model.c userspace/emulator.c -pthread -o build/pmctl
+cc -I/opt/homebrew/opt/libffi/include -I/opt/homebrew/opt/zlib/include -I/opt/homebrew/opt/expat/include -Iinclude -Iuserspace -O1 -g -std=c11 -Wall -Wextra -Werror -Wpedantic -fsanitize=address,undefined -fno-omit-frame-pointer -L/opt/homebrew/opt/libffi/lib -L/opt/homebrew/opt/zlib/lib -L/opt/homebrew/opt/expat/lib tests/test_model.c core/pm_model.c userspace/emulator.c -pthread -o build/test_model
+./build/test_model
+PASS all 16 transitions, DVFS ordering, busy rejection, IRQ mask/W1C
+PASS invalid register/value isolation, power clamp, thermal trip during transition
+PASS 10000 deterministic randomized transitions and voltage invariant
+PASS 50000 adversarial register writes, ticks and asynchronous thermal events
+PASS asynchronous completion, error, timeout recovery, dropped IRQ fallback
+./tests/cli-test.sh
+PASS CLI argument validation and complete demo session
+./build/pmctl --emulate stress 8 40
+stress threads=8 operations=320 errors=0
+pstate=3 target=3 limit_w=250 temp_mc=40000 status=2 error=0 mhz=300 mv=650 sequence=320 transitions=320 timeouts=0 lost_irqs=0
+./build/pmctl --emulate bench 100
+backend,samples,mean_us,p50_us,p95_us,p99_us,max_us
+native-emulator,100,3843.090,3866.000,3914.000,3921.000,4070.000

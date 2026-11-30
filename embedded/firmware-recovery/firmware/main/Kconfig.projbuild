@@ -1,0 +1,13 @@
+menu "Weather Recovery"
+config REC_SENSOR_ENABLE
+ bool "Enable historical RUST-2 SHTC3 wiring (GPIO7/8)"
+ default n
+ help
+  Saved lab logs show GPIO7/8. Enable only for that verified board revision.
+config REC_FAULT_INJECTION
+ bool "Enable physical-console fault injection for lab validation"
+ default n
+config REC_WEATHER_URL
+ string "Remote weather HTTPS endpoint (metric compact format)"
+ default "https://wttr.in/Santa+Cruz?format=%t,%h&m"
+endmenu

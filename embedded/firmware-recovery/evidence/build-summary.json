@@ -1,0 +1,21 @@
+{
+  "measurement_kind": "cross_compiled_artifact",
+  "host": "macOS-15.7.4-arm64-arm-64bit",
+  "profiles": {
+    "build": {
+      "binary_bytes": 968112,
+      "slot_bytes": 1966080,
+      "free_slot_bytes": 997968,
+      "sha256": "7e654ea99320877474631bdad01d909c23b881d9c5d8c7e01dc6b254a8212213"
+    },
+    "build-lab": {
+      "binary_bytes": 971968,
+      "slot_bytes": 1966080,
+      "free_slot_bytes": 994112,
+      "sha256": "9ee3028e386f34ef90f2be46389c3223fdb0b236cf03c4d59bd4ef1775947262"
+    }
+  },
+  "physical_hardware_verified": false,
+  "boot_to_ready_ms": null,
+  "runtime_heap_and_stack": null
+}

@@ -1,0 +1,47 @@
+esptool.py v4.12.0
+File size: 968112 (bytes)
+
+ESP32C3 image header
+====================
+Image version: 1
+Entry point: 0x403802ea
+Segments: 6
+Flash size: 4MB
+Flash freq: 80m
+Flash mode: DIO
+
+ESP32C3 extended image header
+=============================
+WP pin: 0xee (disabled)
+Flash pins drive settings: clk_drv: 0x0, q_drv: 0x0, d_drv: 0x0, cs0_drv: 0x0, hd_drv: 0x0, wp_drv: 0x0
+Chip ID: 5 (ESP32-C3)
+Minimal chip revision: v0.3, (legacy min_rev = 3)
+Maximal chip revision: v1.99
+
+Segments information
+====================
+Segment   Length   Load addr   File offs  Memory types
+-------  -------  ----------  ----------  ------------
+      0  0x304f4  0x3c0b0020  0x00000018  DROM
+      1  0x0313c  0x3fc93a00  0x00030514  DRAM, BYTE_ACCESSIBLE
+      2  0x0c9b8  0x40380000  0x00033658  IRAM
+      3  0xa56c8  0x42000020  0x00040018  IROM
+      4  0x06e70  0x4038c9b8  0x000e56e8  IRAM
+      5  0x00020  0x50000000  0x000ec560  RTC_IRAM, RTC_DRAM
+
+ESP32C3 image footer
+====================
+Checksum: 0x92 (valid)
+Validation hash: d1a4a99d4b791ae1d3252bc4f8c717e39ace62b86c345c88548009b170937aa9 (valid)
+
+Application information
+=======================
+Project name: weather_recovery
+App version: 0.1.0
+Compile time: Oct 29 2026 13:43:10
+ELF file SHA256: 657f79610acaa65f341ccf5eab96d3ef6423a9cc9fc1001641ac78c491b5ef18
+ESP-IDF: v5.5.6
+Minimal eFuse block revision: 0.0
+Maximal eFuse block revision: 1.99
+MMU page size: 64 KB
+Secure version: 0

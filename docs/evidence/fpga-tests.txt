@@ -1,0 +1,8 @@
+/Applications/Xcode.app/Contents/Developer/usr/bin/make -C fpga test
+python3 tests/differential.py
+PASS RTL/C differential: 5262 operations, every register and IRQ compared
+tests/tb_core.v:35: $finish called at 105260000 (1ps)
+iverilog -g2012 -s tb_uart -o ../build/fpga/tb_uart rtl/top.v rtl/pm_core.v rtl/uart.v tests/tb_uart.v
+vvp ../build/fpga/tb_uart
+PASS full UART: framing, ID, transitions, checksum rejection, thermal, stall/abort, resync, reset
+tests/tb_uart.v:71: $finish called at 294110000 (1ps)

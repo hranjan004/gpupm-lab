@@ -1,0 +1,38 @@
+Executing action: size
+Running ninja in directory ./firmware-recovery/build-lab
+Executing "ninja all"...
+[1/4] cd ./firmware-recovery/build-lab/esp-idf/esptool_py && ~/.espressif/python_env/idf5.5_py3.9_env/bin/python $HOME/esp-idf-v5.5.6/components/partition_table/check_sizes.py --offset 0x8000 partition --type app ./firmware-recovery/build-lab/partition_table/partition-table.bin ./firmware-recovery/build-lab/weather_recovery.bin
+weather_recovery.bin binary size 0xed4c0 bytes. Smallest app partition is 0x1e0000 bytes. 0xf2b40 bytes (51%) free.
+[2/4] Performing build step for 'bootloader'
+[1/1] cd ./firmware-recovery/build-lab/bootloader/esp-idf/esptool_py && ~/.espressif/python_env/idf5.5_py3.9_env/bin/python $HOME/esp-idf-v5.5.6/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x0 ./firmware-recovery/build-lab/bootloader/bootloader.bin
+Bootloader binary size 0x5150 bytes. 0x2eb0 bytes (36%) free.
+[3/4] No install step for 'bootloader'
+[4/4] Completed 'bootloader'
+Running ninja in directory ./firmware-recovery/build-lab
+Executing "ninja size"...
+[0/1] cd ./firmware-recovery/build-lab && /opt/homebrew/bin/cmake -D "IDF_SIZE_TOOL=~/.espressif/python_env/idf5.5_py3.9_env/bin/python;-m;esp_idf_size" -D MAP_FILE=./firmware-recovery/build-lab/weather_recovery.map -D OUTPUT_JSON= -P $HOME/esp-idf-v5.5.6/tools/cmake/run_size_tool.cmake
+                           Memory Type Usage Summary
+┏━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━┳━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━┓
+┃ Memory            ┃              ┃          ┃                ┃               ┃
+┃ Type/Section      ┃ Used [bytes] ┃ Used [%] ┃ Remain [bytes] ┃ Total [bytes] ┃
+┡━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━╇━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━┩
+│ Flash Code        │       679266 │          │                │               │
+│    .text          │       679266 │          │                │               │
+│ Flash Data        │       200204 │          │                │               │
+│    .rodata        │       199708 │          │                │               │
+│    .appdesc       │          256 │          │                │               │
+│    .init_array    │          240 │          │                │               │
+│ DRAM              │       112058 │    34.88 │         209238 │        321296 │
+│    .text          │        79926 │    24.88 │                │               │
+│    .bss           │        19712 │     6.14 │                │               │
+│    .data          │        12420 │     3.87 │                │               │
+│ RTC SLOW          │           56 │     0.68 │           8136 │          8192 │
+│    .force_slow    │           32 │     0.39 │                │               │
+│    .rtc_reserved  │           24 │     0.29 │                │               │
+└───────────────────┴──────────────┴──────────┴────────────────┴───────────────┘
+Total image size: 971608 bytes (.bin may be padded larger)
+Note: The reported total sizes may be smaller than those in the technical
+reference manual due to reserved memory and application configuration. The total
+flash size available for the application is not included by default, as it
+cannot be reliably determined due to the presence of other data like the
+bootloader, partition table, and application partition size.

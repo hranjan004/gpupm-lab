@@ -1,0 +1,26 @@
+{
+  "date": "2026-10-29",
+  "failed_ci_run": 40960071738,
+  "failed_ci_fmax_mhz": 24.88,
+  "constraint_mhz": 25.125,
+  "local_fmax": {
+    "pixel": {
+      "achieved": 30.62224578857422,
+      "constraint": 25.125
+    }
+  },
+  "local_logic_cells": {
+    "available": 5280,
+    "used": 2056
+  },
+  "local_yosys": "0.55 (60f126cd00c94892782470192d6c9f7abebe7c05)",
+  "frame_sha256": "38dfaa866d2c4fefccc83287a65e9d3e1b25363506754b379fea570af8fac0f1",
+  "frame_matches_previous": true,
+  "numeric_pixel_checks": 57344,
+  "simulated_frames_scoreboard": 2,
+  "hardware_programmed": false,
+  "pipeline_only_ci_run": 40960833136,
+  "pipeline_only_ci_fmax_mhz": 24.52,
+  "table_width_only_ci_run": 40961200693,
+  "table_width_only_ci_fmax_mhz": 24.29
+}

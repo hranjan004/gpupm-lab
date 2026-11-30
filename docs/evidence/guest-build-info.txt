@@ -1,0 +1,7 @@
+kernel=6.1.0-54-arm64
+cc (Debian 12.2.0-14+deb12u1) 12.2.0
+linux-headers-6.1.0-54-arm64	6.1.190-1
+linux-image-6.1.0-54-arm64	6.1.190-1
+cbc7dcd22b574dee70d2ebe575a525ed7dfeb04aaccc2da67c0b1a776d971098  build/guest/Image
+398a2c5f16bee10e221e8bbff513a2d56572c26d3f9ccb05afe99e5b8d4feb08  build/guest/initramfs.cpio.gz
+5c65c81bc3befbacaece749c0c0937fffcae07d867c5c1f8dd79f8e6e6de9ba2  build/module/kernel/gpupm.ko

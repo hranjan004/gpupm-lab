@@ -1,0 +1,4 @@
+# Historical RUST-2 board profile; fault commands are deliberately lab-only.
+CONFIG_REC_SENSOR_ENABLE=y
+CONFIG_REC_FAULT_INJECTION=y
+CONFIG_ESP_CONSOLE_USB_SERIAL_JTAG=y
